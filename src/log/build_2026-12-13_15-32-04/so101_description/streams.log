@@ -1,0 +1,170 @@
+[0.117s] Invoking command in '/mnt/d/ros_ws/src/build/so101_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /mnt/d/ros_ws/src/so101_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/mnt/d/ros_ws/src/install/so101_description
+[0.551s] -- The C compiler identification is GNU 11.4.0
+[1.389s] -- The CXX compiler identification is GNU 11.4.0
+[1.901s] -- Detecting C compiler ABI info
+[2.648s] -- Detecting C compiler ABI info - done
+[2.673s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.676s] -- Detecting C compile features
+[2.690s] -- Detecting C compile features - done
+[2.756s] -- Detecting CXX compiler ABI info
+[3.454s] -- Detecting CXX compiler ABI info - done
+[3.475s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.476s] -- Detecting CXX compile features
+[3.477s] -- Detecting CXX compile features - done
+[3.632s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.866s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.006s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.782s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[5.551s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.631s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.723s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.840s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.972s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.523s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.565s] -- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.809s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[11.802s] -- Found FastRTPS: /opt/ros/humble/include  
+[17.049s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[17.281s] -- Looking for pthread.h
+[18.300s] -- Looking for pthread.h - found
+[18.317s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[19.276s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[19.286s] -- Found Threads: TRUE  
+[19.658s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[20.226s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[20.232s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[20.234s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[24.325s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[24.389s] -- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)
+[25.310s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[25.316s] -- Checking for module 'bullet>=2.82'
+[25.348s] --   Found bullet, version 3.05
+[25.685s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[25.772s] -- Found assimp: /usr/include (found version "5.2.0") 
+[26.175s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[26.652s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[27.615s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[27.714s] -- Looking for ignition-math6 -- found version 6.16.0
+[27.757s] -- Searching for dependencies of ignition-math6
+[27.761s] -- Looking for OGRE...
+[27.766s] -- OGRE_PREFIX_WATCH changed.
+[27.770s] -- Checking for module 'OGRE'
+[27.845s] --   Found OGRE, version 1.9.0
+[27.884s] -- Found Ogre Ghadamon (1.9.0)
+[28.750s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[28.758s] -- Looking for OGRE_Paging...
+[29.569s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[29.574s] -- Looking for OGRE_Terrain...
+[30.203s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[30.205s] -- Looking for OGRE_Property...
+[30.993s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[30.996s] -- Looking for OGRE_RTShaderSystem...
+[31.831s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[31.834s] -- Looking for OGRE_Volume...
+[32.632s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[32.634s] -- Looking for OGRE_Overlay...
+[33.574s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[74.375s] -- Looking for ignition-math6 -- found version 6.16.0
+[74.446s] -- Looking for ignition-transport8 -- found version 8.2.1
+[74.449s] -- Searching for dependencies of ignition-transport8
+[76.950s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[79.249s] -- Checking for module 'uuid'
+[79.274s] --   Found uuid, version 2.37.2
+[79.296s] -- Found UUID: TRUE  
+[79.386s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[79.389s] -- Searching for dependencies of ignition-msgs5
+[81.866s] -- Looking for ignition-math6 -- found version 6.16.0
+[81.872s] -- Checking for module 'tinyxml2'
+[81.899s] --   Found tinyxml2, version 9.0.0
+[81.925s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[81.973s] -- Looking for ignition-common3 -- found version 3.14.0
+[81.975s] -- Searching for dependencies of ignition-common3
+[82.034s] -- Looking for dlfcn.h - found
+[82.108s] -- Looking for libdl - found
+[82.113s] -- Found DL: TRUE  
+[82.324s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[82.326s] -- Searching for <ignition-common3> component [graphics]
+[82.373s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[82.376s] -- Searching for dependencies of ignition-common3-graphics
+[82.379s] -- Looking for ignition-math6 -- found version 6.16.0
+[82.469s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[82.471s] -- Searching for dependencies of ignition-fuel_tools4
+[86.810s] -- Found CURL: /mnt/d/msys64/mingw64/lib/cmake/CURL/CURLConfig.cmake (found version "8.15.0")  
+[86.876s] -- Checking for module 'jsoncpp'
+[86.907s] --   Found jsoncpp, version 1.9.5
+[86.931s] -- Found JSONCPP: TRUE  
+[86.935s] -- Checking for module 'libzip'
+[86.963s] --   Found libzip, version 1.7.3
+[86.984s] -- Found ZIP: TRUE  
+[86.988s] -- Looking for ignition-common3 -- found version 3.14.0
+[86.991s] -- Looking for ignition-math6 -- found version 6.16.0
+[86.994s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[87.046s] -- Gazebo version: 11.10
+[87.053s] -- Checking for module 'tbb'
+[87.078s] --   Found tbb, version 2021.5.0
+[87.410s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[91.372s] -- Added test 'flake8' to check Python code syntax and style conventions
+[91.995s] -- Added test 'lint_cmake' to check CMake code style
+[92.333s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[94.932s] -- Added test 'xmllint' to check XML markup files
+[95.271s] -- Configuring done
+[95.710s] -- Generating done
+[96.069s] -- Build files have been written to: /mnt/d/ros_ws/src/build/so101_description
+[96.080s] Invoked command in '/mnt/d/ros_ws/src/build/so101_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /mnt/d/ros_ws/src/so101_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/mnt/d/ros_ws/src/install/so101_description
+[96.095s] Invoking command in '/mnt/d/ros_ws/src/build/so101_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /mnt/d/ros_ws/src/build/so101_description -- -j16 -l16
+[96.306s] Invoked command in '/mnt/d/ros_ws/src/build/so101_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /mnt/d/ros_ws/src/build/so101_description -- -j16 -l16
+[96.351s] Invoking command in '/mnt/d/ros_ws/src/build/so101_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /mnt/d/ros_ws/src/build/so101_description
+[96.361s] -- Install configuration: ""
+[96.372s] -- Execute custom install script
+[96.456s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/urdf/lerobot/so101/so101.urdf.xacro
+[96.502s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/urdf/lerobot/so101/so101_base.xacro
+[96.550s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/urdf/lerobot/so101/so101_cameras.xacro
+[96.621s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/urdf/lerobot/so101/so101_dual.urdf.xacro
+[96.676s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/urdf/lerobot/so101/so101_gazebo.xacro
+[96.738s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/urdf/lerobot/so101/so101_ros2_control.xacro
+[96.948s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/base_motor_holder_so101_v1.stl
+[96.999s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/base_so101_v2.stl
+[97.057s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/motor_holder_so101_base_v1.stl
+[97.169s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/motor_holder_so101_wrist_v1.stl
+[97.228s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_0.stl
+[97.305s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_1.stl
+[97.358s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_2.stl
+[97.414s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_3.stl
+[97.475s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_4.stl
+[97.542s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_5.stl
+[97.612s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_6.stl
+[97.674s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_col_7.stl
+[97.735s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/moving_jaw_so101_v1.stl
+[97.794s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/rotation_pitch_so101_v1.stl
+[97.871s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/sts3215_03a_no_horn_v1.stl
+[97.930s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/sts3215_03a_v1.stl
+[97.990s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/under_arm_so101_v1.stl
+[98.059s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/upper_arm_so101_v1.stl
+[98.139s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/waveshare_mounting_plate_so101_v2.stl
+[98.193s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_0.stl
+[98.254s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_1.stl
+[98.317s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_2.stl
+[98.449s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_3.stl
+[98.495s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_4.stl
+[98.546s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_5.stl
+[98.605s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_6.stl
+[98.662s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_col_7.stl
+[98.736s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_follower_so101_v1.stl
+[98.809s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/meshes/lerobot/so101/wrist_roll_pitch_so101_v2.stl
+[98.899s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/launch/gazebo_sim.launch.py
+[99.021s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/ament_index/resource_index/package_run_dependencies/so101_description
+[99.117s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/ament_index/resource_index/parent_prefix_path/so101_description
+[99.172s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/environment/ament_prefix_path.sh
+[99.265s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/environment/ament_prefix_path.dsv
+[99.310s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/environment/path.sh
+[99.348s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/environment/path.dsv
+[99.390s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/local_setup.bash
+[99.436s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/local_setup.sh
+[99.471s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/local_setup.zsh
+[99.510s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/local_setup.dsv
+[99.562s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/package.dsv
+[99.636s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/ament_index/resource_index/packages/so101_description
+[99.710s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/cmake/so101_descriptionConfig.cmake
+[99.754s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/cmake/so101_descriptionConfig-version.cmake
+[99.799s] -- Symlinking: /mnt/d/ros_ws/src/install/so101_description/share/so101_description/package.xml
+[99.845s] Invoked command in '/mnt/d/ros_ws/src/build/so101_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /mnt/d/ros_ws/src/build/so101_description

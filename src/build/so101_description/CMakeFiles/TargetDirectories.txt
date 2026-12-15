@@ -1,0 +1,9 @@
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/uninstall.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/so101_description_uninstall.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/test.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/edit_cache.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/rebuild_cache.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/list_install_components.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/install.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/install/local.dir
+/mnt/d/ros_ws/src/build/so101_description/CMakeFiles/install/strip.dir
